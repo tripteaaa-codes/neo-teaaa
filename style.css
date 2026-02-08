@@ -1,0 +1,127 @@
+* {
+      scroll-behavior: smooth;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      color: #000;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    header {
+      background-color: rgba(0, 0, 0, 0.85);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+    }
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    header .logo span {
+      color: #f59e0b;
+    }
+    header .logo-img {
+      height: 40px;
+      width: 40px;
+      object-fit: contain;
+      margin-right: 0.5rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    nav a:hover, nav a.active {
+      color: #f59e0b;
+      font-weight: bold;
+    }
+    .reservation {
+      color: #f59e0b;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('herbal\ cig.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: bold;
+    }
+    .hero h1 span {
+      color: #ef9b08;
+      font-size: 4rem;
+    }
+    .hero p {
+      margin-top: 10px;
+      font-size: 1rem;
+      font-style: italic;
+    }
+    section {
+      padding: 100px 20px 40px;
+    }
+    .section-light {
+      background-color: #f4f4f4;
+    }
+    .section-dark {
+      background-color: #2c2c2c;
+      color: #fff;
+    }
+    .section-orange {
+      background-color: #f59e0b;
+      color: #000;
+    }
+    .content-boxes, .herb-boxes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .box, .herb-box {
+      flex: 1 1 250px;
+      background-color: #fff;
+      color: #000;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .section-dark .box {
+      background-color: #1a1a1a;
+      color: #fff;
+    }
+    footer {
+      background-color: #222;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    .footer-nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .footer-nav a:hover {
+      text-decoration: underline;
+    }
